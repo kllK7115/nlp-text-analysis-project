@@ -1,0 +1,7 @@
+id,text,expected
+E1,The instructions were clear.,positive
+E2,The instructions were not clear.,negative
+E3,The answers were incorrect.,negative
+E4,The lab started at nine.,neutral
+E5,"Great, another broken translation.",negative
+E6,"Great, another delay.",negative

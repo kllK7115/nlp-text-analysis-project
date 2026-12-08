@@ -1,0 +1,93 @@
+{
+  "documents": [
+    {
+      "id": "D1",
+      "characters": 69,
+      "tokens": 9,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "D2",
+      "characters": 61,
+      "tokens": 8,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "D3",
+      "characters": 64,
+      "tokens": 10,
+      "sentiment": "positive"
+    },
+    {
+      "id": "D4",
+      "characters": 56,
+      "tokens": 7,
+      "sentiment": "negative"
+    },
+    {
+      "id": "D5",
+      "characters": 70,
+      "tokens": 9,
+      "sentiment": "neutral"
+    },
+    {
+      "id": "D6",
+      "characters": 79,
+      "tokens": 12,
+      "sentiment": "neutral"
+    }
+  ],
+  "total_tokens": 55,
+  "top_terms": {
+    "the": 4,
+    "language": 3,
+    "answers": 2,
+    "text": 2,
+    "analyse": 1
+  },
+  "top_terms_without_stop_words": {
+    "language": 3,
+    "answers": 2,
+    "text": 2,
+    "analyse": 1,
+    "chatbot": 1
+  },
+  "sentiment_probes": [
+    {
+      "id": "E1",
+      "text": "The instructions were clear.",
+      "expected": "positive",
+      "predicted": "positive"
+    },
+    {
+      "id": "E2",
+      "text": "The instructions were not clear.",
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": "E3",
+      "text": "The answers were incorrect.",
+      "expected": "negative",
+      "predicted": "negative"
+    },
+    {
+      "id": "E4",
+      "text": "The lab started at nine.",
+      "expected": "neutral",
+      "predicted": "neutral"
+    },
+    {
+      "id": "E5",
+      "text": "Great, another broken translation.",
+      "expected": "negative",
+      "predicted": "neutral"
+    },
+    {
+      "id": "E6",
+      "text": "Great, another delay.",
+      "expected": "negative",
+      "predicted": "positive"
+    }
+  ]
+}
