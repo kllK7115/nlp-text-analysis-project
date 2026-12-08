@@ -1,4 +1,4 @@
-# NLP Text Analysis Lab
+# NLP Text Analysis Project
 
 **Project by Khalid**
 
@@ -20,7 +20,7 @@ The first pair shows how a local negation rule changes the result. The last two 
 - Compares the five most frequent tokens with and without a small stop-word list. Common function words such as **the** can otherwise dominate the list.
 - Applies a small, inspectable sentiment lexicon with a clause-local negation rule and records predictions for six diagnostic cases.
 
-The collection was reconstructed from the supplied lab PDF. Several source lines were clipped, so their endings were completed for this runnable example. The original exercise reported TextBlob polarity of **0.20** for the student feedback example and **0.00** for the translation-error example. Those are reported values from the PDF. The runnable extension uses the included rules and does not require TextBlob.
+The collection was reconstructed from the supplied project PDF. Several source lines were clipped, so their endings were completed for this runnable example. The original exercise reported TextBlob polarity of **0.20** for the student feedback example and **0.00** for the translation-error example. Those are reported values from the PDF. The runnable extension uses the included rules and does not require TextBlob.
 
 ## Run locally
 
